@@ -1,0 +1,24 @@
+# Core dependencies for local stem separation on Apple Silicon
+# Optimized for M1/M2/M3 MacBooks
+
+# PyTorch with MPS (Metal Performance Shaders) support for Apple Silicon GPU
+torch>=2.0.0
+torchaudio>=2.0.0
+
+# Demucs - Best quality stem separation, M1-optimized
+# Note: Using pip install method without lameenc (MP3 encoding optional)
+demucs>=4.0.0
+
+# Audio processing utilities
+soundfile>=0.12.0
+audioread>=3.0.0
+
+# Optional: For web interface (Next.js backend integration)
+fastapi>=0.104.0
+uvicorn[standard]>=0.24.0
+python-multipart>=0.0.6
+
+# Optional: For quality analysis and diagnostics
+numpy>=1.24.0
+scipy>=1.11.0
+librosa>=0.10.0

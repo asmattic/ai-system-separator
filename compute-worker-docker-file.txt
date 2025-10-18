@@ -1,0 +1,38 @@
+# Use a Python image with necessary system libraries for audio
+# We choose a slim version to keep the image small, based on Debian
+FROM python:3.10-slim
+
+# 1. Install System Dependencies
+# 'ffmpeg' is crucial for audio decoding/encoding (Demucs/Spleeter requirement)
+RUN apt-get update && apt-get install -y \
+    ffmpeg \
+    libsm6 \
+    libxext6 \
+    build-essential \
+    && rm -rf /var/lib/apt/lists/*
+
+# 2. Set Working Directory
+WORKDIR /app
+
+# 3. Copy dependencies and install Python packages
+# This includes PyTorch (for Open-Unmix) and TensorFlow (for Spleeter).
+# NOTE: We use pip's no-cache-dir to minimize image size
+COPY requirements.txt .
+
+# Install dependencies, prioritizing the torch/cuda/cu118 combination 
+# for best NVIDIA GPU acceleration, which is what we need for scaling.
+# If running only on CPU, use 'torch' without cuda version.
+RUN pip install --no-cache-dir \
+    torch \
+    torchaudio \
+    tensorflow \
+    spleeter \
+    openunmix \
+    -r requirements.txt
+
+# 4. Copy the Worker Script
+COPY worker_script.py .
+
+# 5. Define the entry point for the worker
+# This will execute the main worker loop when the container starts.
+CMD ["python3", "worker_script.py"]

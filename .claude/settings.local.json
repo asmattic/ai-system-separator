@@ -1,0 +1,28 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(chmod +x /Users/asmattic/dev/using-ai-to-separate-stems-from-audio-files/setup.sh)",
+      "Bash(./setup.sh)",
+      "Bash(source venv/bin/activate)",
+      "Bash(pip install torch torchaudio numpy scipy soundfile --no-cache-dir)",
+      "Bash(pip install \"demucs>=4.0.0\" --no-deps)",
+      "Bash(pip install einops julius dora-search diffq)",
+      "Bash(pip install tqdm openunmix)",
+      "Bash(python test_installation.py)",
+      "Bash(python -c \"from demucs import pretrained; print(dir(pretrained))\")",
+      "Bash(python create_test_audio.py)",
+      "Bash(python separate_stems.py test_audio.wav)",
+      "Bash(./venv/bin/python separate_stems.py test_audio.wav)",
+      "Bash(./venv/bin/python -c \"import sys; print(''Python:'', sys.executable); import demucs; print(''Demucs found:'', demucs.__version__)\")",
+      "Bash(./venv/bin/python -c \"from demucs import pretrained; from demucs.apply import apply_model; from demucs.audio import AudioFile, save_audio; print(''All imports successful!'')\")",
+      "Bash(./venv/bin/pip install lameenc)",
+      "Bash(./venv/bin/python test_imports.py)",
+      "Bash(./venv/bin/python separate_stems.py --help)",
+      "Bash(./venv/bin/python separate_stems.py test_audio.wav --tier fast)",
+      "Bash(chmod +x /Users/asmattic/dev/using-ai-to-separate-stems-from-audio-files/demo_tiers.sh)",
+      "Bash(./venv/bin/python separate_stems.py test_audio.wav --tier fast --output test_with_analysis)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
