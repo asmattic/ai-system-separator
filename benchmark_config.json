@@ -1,0 +1,15 @@
+{
+  "version": "1.0",
+  "created": "2025-10-18",
+  "description": "Quick test benchmark configuration",
+  "songs": [
+    {
+      "path": "test_audio.wav",
+      "title": "Test Audio (Synthetic)",
+      "artist": "System Generated",
+      "genre": "electronic",
+      "duration_sec": 10,
+      "notes": "Synthetic test audio with drums, bass, and synth"
+    }
+  ]
+}

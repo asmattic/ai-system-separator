@@ -1,0 +1,47 @@
+{
+  "version": "1.0",
+  "created": "2025-10-18",
+  "description": "Example benchmark configuration - copy to benchmark_config.json and add your test songs",
+  "songs": [
+    {
+      "path": "test_songs/rock/song1.mp3",
+      "title": "Example Rock Song",
+      "artist": "Artist Name",
+      "genre": "rock",
+      "duration_sec": 240,
+      "notes": "Guitar-heavy track, good for testing slow tier"
+    },
+    {
+      "path": "test_songs/pop/song2.mp3",
+      "title": "Example Pop Song",
+      "artist": "Artist Name",
+      "genre": "pop",
+      "duration_sec": 180,
+      "notes": "Clean production, fast tier should work well"
+    },
+    {
+      "path": "test_songs/jazz/song3.mp3",
+      "title": "Example Jazz Song",
+      "artist": "Artist Name",
+      "genre": "jazz",
+      "duration_sec": 300,
+      "notes": "Complex arrangement with piano, test slow tier"
+    },
+    {
+      "path": "test_songs/electronic/song4.mp3",
+      "title": "Example Electronic Song",
+      "artist": "Artist Name",
+      "genre": "electronic",
+      "duration_sec": 210,
+      "notes": "Heavy bass, test bass separation"
+    },
+    {
+      "path": "test_songs/acoustic/song5.mp3",
+      "title": "Example Acoustic Song",
+      "artist": "Artist Name",
+      "genre": "acoustic",
+      "duration_sec": 200,
+      "notes": "Guitar and vocals only, test vocal separation"
+    }
+  ]
+}

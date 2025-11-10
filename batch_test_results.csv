@@ -1,0 +1,2 @@
+input_file,input_path,output_dir,status,tier,quality_score,processing_time_sec,issues_found,recommended_tier,error
+test_audio.wav,test_audio.wav,test_audio_separated,completed,fast,90.0,5.6,1,medium,

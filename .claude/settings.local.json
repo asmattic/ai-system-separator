@@ -23,7 +23,13 @@
       "Bash(./venv/bin/python separate_stems.py test_audio.wav --tier fast --output test_with_analysis)",
       "Bash(git init)",
       "Bash(git add .gitignore)",
-      "Bash(git add -u)"
+      "Bash(git add -u)",
+      "Bash(git commit -m \"$(cat <<''EOF''\nfeat: Add quality analysis system and 3-tier model selection\n\nMajor Features Added:\n- 🎯 3-tier quality system (fast/medium/slow)\n- 🔍 Automatic quality analysis with stem artifact detection\n- 💡 Smart tier upgrade recommendations\n- ⚖️ Quality scoring (0-100) with detailed metrics\n\nQuality Analysis Features:\n- Vocal bleed detection\n- Clipping/distortion analysis\n- Silence detection\n- Spectral noise analysis\n- Energy level monitoring\n- Cross-stem analysis\n\nImplementation:\n- model_tiers.py: Tier configuration and recommendation engine\n- quality_analyzer.py: Comprehensive quality analysis module\n- separate_stems.py: Updated with tier support and quality analysis\n- Added --tier and --no-analysis CLI options\n\nDocumentation:\n- QUALITY_ANALYSIS_GUIDE.md: Complete quality analysis manual\n- TIER_SYSTEM_SUMMARY.md: Tier implementation details\n- FINAL_IMPLEMENTATION_SUMMARY.md: Complete project overview\n- Updated QUICKSTART.md with quality analysis section\n\nTesting:\n- Validated on M1 Max with MPS acceleration\n- Quality analysis successfully detects artifacts\n- Tier recommendations working correctly\n\n🤖 Generated with [Claude Code](https://claude.com/claude-code)\n\nCo-Authored-By: Claude <noreply@anthropic.com>\nEOF\n)\")",
+      "Bash(git remote add origin git@github.com:asmattic/ai-system-separator.git)",
+      "Bash(git branch -M main)",
+      "Bash(git push -u origin main)",
+      "Bash(python batch_processor.py test_audio.wav --tier fast --csv batch_test_results.csv)",
+      "Bash(python batch_processor.py test_audio.wav --tier fast --csv batch_test_results.csv --no-skip)"
     ],
     "deny": [],
     "ask": []
